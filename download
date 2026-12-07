@@ -1,7 +1,0 @@
-# Course data and generated CSV outputs
-*.csv
-base_E3.zip
-base_E3/
-salida/
-E3_salida/
-__pycache__/
